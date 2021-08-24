@@ -1,8 +1,7 @@
 #  PSD-to-HTML-1 
 ***
-## convert psd template to HTML&CSS only
-
+## I converted PSD template to HTML&CSS only
 
 ### not responsive yet
 
-Tap [here](https://365psd.com/download/focal-resume-psd-theme-54071)to download the template
+Tap [here](https://365psd.com/download/focal-resume-psd-theme-54071) to download the template
